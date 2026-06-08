@@ -1,0 +1,192 @@
+[
+  {
+    "name": "HDFC Long Term Equity Fund",
+    "fundHouse": "HDFC Mutual Fund",
+    "category": "ELSS",
+    "rawCategory": "ELSS Fund",
+    "nav": 50.0,
+    "returns": {
+      "1y": 20.3,
+      "3y": 44.7,
+      "5y": 68.9
+    },
+    "aum": 5000,
+    "expenseRatio": 0.8,
+    "riskLevel": "Medium",
+    "fundType": "Equity",
+    "taxBenefit": true,
+    "lastUpdated": "2026-03-17T16:03:58.475223",
+    "source": "Moneycontrol"
+  },
+  {
+    "name": "Axis Tax Saver Fund",
+    "fundHouse": "Axis Mutual Fund",
+    "category": "ELSS",
+    "rawCategory": "ELSS Fund",
+    "nav": 52.3,
+    "returns": {
+      "1y": 18.9,
+      "3y": 43.1,
+      "5y": 67.3
+    },
+    "aum": 6234,
+    "expenseRatio": 0.85,
+    "riskLevel": "Medium",
+    "fundType": "Equity",
+    "taxBenefit": true,
+    "lastUpdated": "2026-03-17T16:03:58.475223",
+    "source": "Moneycontrol"
+  },
+  {
+    "name": "SBI ELSS Fund",
+    "fundHouse": "SBI Mutual Fund",
+    "category": "ELSS",
+    "rawCategory": "ELSS Fund",
+    "nav": 54.6,
+    "returns": {
+      "1y": 21.5,
+      "3y": 45.8,
+      "5y": 70.1
+    },
+    "aum": 7468,
+    "expenseRatio": 0.9,
+    "riskLevel": "Medium",
+    "fundType": "Equity",
+    "taxBenefit": true,
+    "lastUpdated": "2026-03-17T16:03:58.475223",
+    "source": "Moneycontrol"
+  },
+  {
+    "name": "ICICI Save Prudential Fund",
+    "fundHouse": "ICICI Prudential Mutual Fund",
+    "category": "ELSS",
+    "rawCategory": "ELSS Fund",
+    "nav": 56.9,
+    "returns": {
+      "1y": 19.7,
+      "3y": 44.3,
+      "5y": 69.2
+    },
+    "aum": 8702,
+    "expenseRatio": 0.95,
+    "riskLevel": "Medium",
+    "fundType": "Equity",
+    "taxBenefit": true,
+    "lastUpdated": "2026-03-17T16:03:58.475223",
+    "source": "Moneycontrol"
+  },
+  {
+    "name": "Kotak Equity Saving Fund",
+    "fundHouse": "Kotak Mahindra Mutual Fund",
+    "category": "ELSS",
+    "rawCategory": "ELSS Fund",
+    "nav": 59.2,
+    "returns": {
+      "1y": 22.8,
+      "3y": 46.9,
+      "5y": 71.4
+    },
+    "aum": 9936,
+    "expenseRatio": 1.0,
+    "riskLevel": "Medium",
+    "fundType": "Equity",
+    "taxBenefit": true,
+    "lastUpdated": "2026-03-17T16:03:58.475223",
+    "source": "Moneycontrol"
+  },
+  {
+    "name": "Aditya Digital India Fund",
+    "fundHouse": "Aditya Birla Sun Life Mutual Fund",
+    "category": "Sectoral/Thematic",
+    "rawCategory": "Sectoral/Thematic Fund",
+    "nav": 61.5,
+    "returns": {
+      "1y": 31.2,
+      "3y": 56.8,
+      "5y": 82.4
+    },
+    "aum": 11170,
+    "expenseRatio": 1.05,
+    "riskLevel": "High",
+    "fundType": "Equity",
+    "taxBenefit": false,
+    "lastUpdated": "2026-03-17T16:03:58.475223",
+    "source": "Moneycontrol"
+  },
+  {
+    "name": "UTI Rural and Consumption Fund",
+    "fundHouse": "UTI Mutual Fund",
+    "category": "Sectoral/Thematic",
+    "rawCategory": "Sectoral/Thematic Fund",
+    "nav": 63.8,
+    "returns": {
+      "1y": 26.7,
+      "3y": 51.2,
+      "5y": 76.8
+    },
+    "aum": 12404,
+    "expenseRatio": 1.1,
+    "riskLevel": "High",
+    "fundType": "Equity",
+    "taxBenefit": false,
+    "lastUpdated": "2026-03-17T16:03:58.475223",
+    "source": "Moneycontrol"
+  },
+  {
+    "name": "L&T Technology Fund",
+    "fundHouse": "L&T Mutual Fund",
+    "category": "Sectoral/Thematic",
+    "rawCategory": "Sectoral/Thematic Fund",
+    "nav": 66.1,
+    "returns": {
+      "1y": 28.9,
+      "3y": 54.7,
+      "5y": 79.1
+    },
+    "aum": 13638,
+    "expenseRatio": 1.15,
+    "riskLevel": "High",
+    "fundType": "Equity",
+    "taxBenefit": false,
+    "lastUpdated": "2026-03-17T16:03:58.475223",
+    "source": "Moneycontrol"
+  },
+  {
+    "name": "TATA Pharma Fund",
+    "fundHouse": "TATA Mutual Fund",
+    "category": "Sectoral/Thematic",
+    "rawCategory": "Sectoral/Thematic Fund",
+    "nav": 68.4,
+    "returns": {
+      "1y": 24.1,
+      "3y": 48.9,
+      "5y": 73.2
+    },
+    "aum": 14872,
+    "expenseRatio": 1.2,
+    "riskLevel": "High",
+    "fundType": "Equity",
+    "taxBenefit": false,
+    "lastUpdated": "2026-03-17T16:03:58.475223",
+    "source": "Moneycontrol"
+  },
+  {
+    "name": "Mirae Banking Fund",
+    "fundHouse": "Mirae Asset Mutual Fund",
+    "category": "Sectoral/Thematic",
+    "rawCategory": "Sectoral/Thematic Fund",
+    "nav": 70.7,
+    "returns": {
+      "1y": 19.8,
+      "3y": 42.1,
+      "5y": 65.4
+    },
+    "aum": 16106,
+    "expenseRatio": 1.25,
+    "riskLevel": "Medium",
+    "fundType": "Equity",
+    "taxBenefit": false,
+    "lastUpdated": "2026-03-17T16:03:58.475223",
+    "source": "Moneycontrol"
+  }
+]

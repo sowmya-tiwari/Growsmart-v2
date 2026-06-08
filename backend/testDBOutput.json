@@ -1,0 +1,27 @@
+{
+  "_id": "69bb8ea67ae4f898be4ff932",
+  "name": "360 ONE Dynamic Bond Fund - Regular Plan - Growth Option",
+  "fundHouse": "UTI Mutual Fund",
+  "category": "Equity",
+  "nav": 23.4449,
+  "returns": {
+    "1y": 12.5,
+    "3y": 14.2,
+    "5y": 15.8
+  },
+  "riskLevel": "High",
+  "aum": 5000000000,
+  "expenseRatio": 1.8,
+  "fundCode": "122612",
+  "isin": "INF579M01183",
+  "source": "Sample",
+  "lastUpdated": "2026-03-19T05:50:27.660Z",
+  "fundType": "Regular",
+  "taxBenefit": false,
+  "tags": [],
+  "benchmark": "NIFTY 50 TRI",
+  "isActive": true,
+  "__v": 0,
+  "createdAt": "2026-03-19T05:50:33.257Z",
+  "updatedAt": "2026-03-19T05:50:33.257Z"
+}
